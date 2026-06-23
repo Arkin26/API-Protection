@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "https://arkiq-api.onrender.com/api/$1" },
+    { "source": "/ws", "destination": "https://arkiq-api.onrender.com/ws" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

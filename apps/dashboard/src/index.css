@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-slate-950 text-slate-100 min-h-screen;
+}
+
+.card {
+  @apply rounded-xl border border-slate-800 bg-slate-900/70 p-4 shadow-lg;
+}
+
+.btn-primary {
+  @apply rounded-lg px-3 py-2 text-sm font-medium transition bg-cyan-500 text-slate-950 hover:bg-cyan-400;
+}
+
+.btn-secondary {
+  @apply rounded-lg px-3 py-2 text-sm font-medium transition bg-slate-800 text-slate-100 hover:bg-slate-700;
+}
+
+.btn-danger {
+  @apply rounded-lg px-3 py-2 text-sm font-medium transition bg-rose-600 text-white hover:bg-rose-500;
+}
+
+.input {
+  @apply w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm outline-none focus:border-cyan-500;
+}
+
+.label {
+  @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-slate-400;
+}

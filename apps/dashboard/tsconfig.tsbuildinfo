@@ -1,0 +1,1 @@
+{"root":["./src/layout.tsx","./src/api.ts","./src/main.tsx","./src/usewebsocket.ts","./src/vite-env.d.ts","./src/pages/chatpage.tsx","./src/pages/guardrailspage.tsx","./src/pages/logspage.tsx","./src/pages/mcpstatuspage.tsx"],"version":"5.9.3"}

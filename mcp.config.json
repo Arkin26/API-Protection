@@ -1,0 +1,18 @@
+{
+  "servers": [
+    {
+      "id": "sandbox-fs",
+      "transport": "stdio",
+      "command": "node",
+      "args": ["packages/sandbox-fs-mcp/dist/index.js"],
+      "env": {
+        "SANDBOX_ROOT": "./sandbox"
+      }
+    },
+    {
+      "id": "context7",
+      "transport": "streamable-http",
+      "url": "https://mcp.context7.com/mcp"
+    }
+  ]
+}
