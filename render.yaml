@@ -3,7 +3,7 @@ services:
     name: arkiq-api
     runtime: node
     plan: free
-    buildCommand: corepack enable && pnpm install && pnpm build
+    buildCommand: corepack enable && corepack prepare pnpm@9.15.9 --activate && pnpm install --frozen-lockfile && pnpm build
     startCommand: node apps/agent-api/dist/index.js
     envVars:
       - key: LLM_PROVIDER
@@ -13,7 +13,7 @@ services:
       - key: DATABASE_PATH
         value: /tmp/arkiq.db
       - key: NODE_VERSION
-        value: 20
+        value: 22
       - key: GROQ_API_KEY
         sync: false
       - key: GROQ_MODEL

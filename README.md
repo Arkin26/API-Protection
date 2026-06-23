@@ -88,7 +88,7 @@ ArkIQ/
 
 | Layer | Technologies |
 |-------|----------------|
-| Runtime | Node.js 20+, TypeScript 5.8, pnpm workspaces |
+| Runtime | Node.js 22+, TypeScript 5.8, pnpm workspaces |
 | API | Fastify 5, `@fastify/cors`, `@fastify/websocket`, SSE for chat |
 | Database | SQLite via Node.js built-in `node:sqlite` (`DatabaseSync`) |
 | LLM | Groq API (OpenAI-compatible client) or local Ollama |
@@ -201,7 +201,7 @@ PORT=3001
 
 ### Prerequisites
 
-- Node.js 20+
+- Node.js 22+ (uses built-in `node:sqlite`)
 - pnpm 9+
 - **Groq API key** (recommended) or Ollama with `ollama pull llama3.2`
 
